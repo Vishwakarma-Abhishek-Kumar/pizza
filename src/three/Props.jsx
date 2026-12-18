@@ -328,9 +328,12 @@ export function Turntable(props) {
   )
 }
 
+// public/models, under the site's base path (/pizza/ on GitHub Pages, / locally)
+const modelUrl = (name) => `${import.meta.env.BASE_URL}models/${name}.glb`
+
 // CC0 props from Poly Haven, normalised to a target size and sat on y = 0.
 export function PolyProp({ name, size = 3, ...props }) {
-  const { scene } = useGLTF(`/models/${name}.glb`)
+  const { scene } = useGLTF(modelUrl(name))
   const obj = useMemo(() => {
     const c = scene.clone(true)
     const box = new THREE.Box3().setFromObject(c)
@@ -349,7 +352,7 @@ export function PolyProp({ name, size = 3, ...props }) {
 }
 
 export const preloadProps = () => {
-  useGLTF.preload('/models/wooden_cutting_board.glb')
-  useGLTF.preload('/models/wooden_bowl_01.glb')
-  useGLTF.preload('/models/wooden_spoon.glb')
+  useGLTF.preload(modelUrl('wooden_cutting_board'))
+  useGLTF.preload(modelUrl('wooden_bowl_01'))
+  useGLTF.preload(modelUrl('wooden_spoon'))
 }
