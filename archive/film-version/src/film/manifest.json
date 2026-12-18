@@ -1,0 +1,82 @@
+{
+  "version": 1797489593069,
+  "fps": 12,
+  "total": 764,
+  "sets": {
+    "d": {
+      "w": 1280,
+      "h": 720
+    },
+    "m": {
+      "w": 576,
+      "h": 720
+    }
+  },
+  "shots": [
+    {
+      "id": "01-hero",
+      "start": 0,
+      "count": 60
+    },
+    {
+      "id": "02-experience",
+      "start": 60,
+      "count": 60
+    },
+    {
+      "id": "03-dough",
+      "start": 120,
+      "count": 44
+    },
+    {
+      "id": "04-stretch",
+      "start": 164,
+      "count": 60
+    },
+    {
+      "id": "05-no-pin",
+      "start": 224,
+      "count": 60
+    },
+    {
+      "id": "06-sauce",
+      "start": 284,
+      "count": 60
+    },
+    {
+      "id": "07-cheese",
+      "start": 344,
+      "count": 60
+    },
+    {
+      "id": "08-toppings",
+      "start": 404,
+      "count": 60
+    },
+    {
+      "id": "09-oven",
+      "start": 464,
+      "count": 60
+    },
+    {
+      "id": "10-bake",
+      "start": 524,
+      "count": 60
+    },
+    {
+      "id": "11-basil",
+      "start": 584,
+      "count": 60
+    },
+    {
+      "id": "12-slice",
+      "start": 644,
+      "count": 60
+    },
+    {
+      "id": "13-box",
+      "start": 704,
+      "count": 60
+    }
+  ]
+}

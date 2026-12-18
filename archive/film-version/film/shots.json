@@ -1,0 +1,70 @@
+{
+  "fps": 12,
+  "quality": 72,
+  "sets": {
+    "d": {
+      "width": 1280,
+      "height": 720
+    },
+    "m": {
+      "width": 576,
+      "height": 720
+    }
+  },
+  "shots": [
+    {
+      "id": "01-hero",
+      "clip": "01-hero.mp4",
+      "phoneX": 0.85
+    },
+    {
+      "id": "02-experience",
+      "clip": "02-experience.mp4"
+    },
+    {
+      "id": "03-dough",
+      "clip": "03-dough.mp4"
+    },
+    {
+      "id": "04-stretch",
+      "clip": "04-stretch.mp4"
+    },
+    {
+      "id": "05-no-pin",
+      "clip": "05-no-pin.mp4"
+    },
+    {
+      "id": "06-sauce",
+      "clip": "06-sauce.mp4"
+    },
+    {
+      "id": "07-cheese",
+      "clip": "07-cheese.mp4"
+    },
+    {
+      "id": "08-toppings",
+      "clip": "08-toppings.mp4"
+    },
+    {
+      "id": "09-oven",
+      "clip": "09-oven.mp4"
+    },
+    {
+      "id": "10-bake",
+      "clip": "10-bake.mp4"
+    },
+    {
+      "id": "11-basil",
+      "clip": "11-basil.mp4"
+    },
+    {
+      "id": "12-slice",
+      "clip": "12-slice.mp4"
+    },
+    {
+      "id": "13-box",
+      "clip": "13-box.mp4",
+      "phoneX": 0.85
+    }
+  ]
+}
